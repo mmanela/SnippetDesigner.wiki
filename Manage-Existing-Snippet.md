@@ -1,8 +1,8 @@
 The following describes how to manage existing snippet files using the Snippet Designer
 
 * Launch the Snippet Explorer from View > Other Windows > Snippet Explorer
-[image:Launching Explorer|ExplorerMenu.png]
 
+![](https://raw.githubusercontent.com/mmanela/SnippetDesginer/master/images/ExplorerMenu.png)
 
 * This will open the Snippet Explorer
 
