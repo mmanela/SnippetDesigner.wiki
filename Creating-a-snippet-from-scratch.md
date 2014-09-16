@@ -23,7 +23,7 @@ The following describes how to create a new snippet file from scratch using the 
 
 * **Right click on the variables/symbols you would like to be replacements and choose make replacement**
 
-![](https://raw.githubusercontent.com/mmanela/SnippetDesginer/master/images/MarkReplacementBefore.png)
+![](https://raw.githubusercontent.com/mmanela/SnippetDesginer/master/images/MakeReplacementBefore.png)
 
 
 * **Afterwards you will see this**
